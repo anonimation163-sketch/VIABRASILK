@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MOVELAR — Móveis confiáveis</title>
+  <meta name="description" content="MOVELAR - móveis com qualidade. Compre direto pelo WhatsApp. Funcionamento: Segunda a Domingo." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Paleta confiável: azul profundo, cinza suave, branco e verde de ação */
+    :root{
+      --blue:#0b4f84; /* confiança */
+      --dark:#072f45;
+      --muted:#6b7785;
+      --accent:#1fa65a; /* ação */
+      --bg:#f7f9fb;
+      --card:#ffffff;
+      --radius:12px;
+      --shadow: 0 6px 18px rgba(11,79,132,0.12);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--dark);line-height:1.4}
+    .container{max-width:1200px;margin:28px auto;padding:0 20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--dark));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    .brand h1{margin:0;font-size:20px}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--dark);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a.cta{background:var(--accent);color:#fff}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;margin-top:22px}
+    .hero-card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+    .hero h2{margin:0 0 10px;font-size:28px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .hero .actions{display:flex;gap:12px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-wpp{background:linear-gradient(90deg,#25D366,#128C7E);color:#fff}
+
+    /* categories */
+    .categories{display:flex;gap:12px;margin-top:20px}
+    .cat{flex:1;background:linear-gradient(180deg,rgba(11,79,132,0.06),transparent);padding:12px;border-radius:12px;display:flex;align-items:center;gap:12px}
+    .cat img{width:64px;height:64px;border-radius:8px;object-fit:cover}
+
+    /* products grid */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:22px}
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .card h3{margin:10px 0 6px;font-size:16px}
+    .price{font-weight:800;color:var(--dark)}
+    .muted{color:var(--muted);font-size:13px}
+    .card .buy{margin-top:auto;padding-top:12px}
+
+    /* footer */
+    footer{margin-top:32px;background:#fff;border-radius:12px;padding:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+    }
+
+    /* little badge for funcionamento */
+    .open-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;background:linear-gradient(90deg,var(--accent),#149049);color:#fff;border-radius:999px;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <h1>MOVELAR</h1>
+          <div class="small">Móveis confiáveis e entrega rápida</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#produtos">Produtos</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#contato">Contato</a>
+        <a class="cta" id="whatsappTop" href="#">Comprar (WhatsApp)</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Móveis que transformam sua casa</h2>
+        <p>Seleção curada de móveis com ótimo acabamento, garantia e atendimento direto via WhatsApp. Funcionamos: <span class="open-badge">Seg — Dom</span></p>
+        <div class="categories" id="categorias">
+          <div class="cat"><img src="https://images.unsplash.com/photo-1549187774-b4e9e4f6c0c8?w=800&q=60&auto=format&fit=crop" alt="Sofás"><div><strong>Sofás</strong><div class="muted">Conforto e design</div></div></div>
+          <div class="cat"><img src="https://images.unsplash.com/photo-1582582494701-3f7bd8bdc6d6?w=800&q=60&auto=format&fit=crop" alt="Mesas"><div><strong>Mesas</strong><div class="muted">Jantar e escritório</div></div></div>
+          <div class="cat"><img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=800&q=60&auto=format&fit=crop" alt="Camas"><div><strong>Camas</strong><div class="muted">Durabilidade</div></div></div>
+        </div>
+        <div style="margin-top:16px" class="actions">
+          <button class="btn btn-primary" onclick="window.location='#produtos'">Ver produtos</button>
+          <button class="btn btn-wpp" id="heroWhats" onclick="openWhats('Quero%20saber%20mais%20sobre%20os%20móveis%20da%20MOVELAR')">Comprar pelo WhatsApp</button>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>Oferta em destaque</h3>
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=60&auto=format&fit=crop" alt="Oferta" style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-top:10px">
+        <h3 style="margin-top:12px">Sofá 3 lugares — PROMO</h3>
+        <div class="muted">Tecido premium + entrega grátis</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+          <div>
+            <div class="price">R$ 1.899,00</div>
+            <div class="muted">ou 10x sem juros</div>
+          </div>
+          <div>
+            <button class="btn btn-wpp" onclick="openWhatsProduct('Sofá%203%20lugares%20PROMO','R$%201.899,00')">Comprar</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="produtos">
+      <h2 style="margin-top:26px">Produtos</h2>
+      <div class="grid">
+        <!-- Produto 1 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1582582494701-3f7bd8bdc6d6?w=1200&q=60&auto=format&fit=crop" alt="Mesa de Jantar" />
+          <h3>Mesa de Jantar 6 lugares</h3>
+          <div class="muted">Madeira maciça, acabamento mate</div>
+          <div style="display:flex;justify-content:space-between;align-items:end;margin-top:10px">
+            <div>
+              <div class="price">R$ 1.299,00</div>
+              <div class="muted">Frete calculado no WhatsApp</div>
+            </div>
+            <div class="buy"><button class="btn btn-wpp" onclick="openWhatsProduct('Mesa%20de%20Jantar%206%20lugares','R$%201.299,00')">Comprar</button></div>
+          </div>
+        </article>
+
+        <!-- Produto 2 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1549187774-b4e9e4f6c0c8?w=1200&q=60&auto=format&fit=crop" alt="Sofá" />
+          <h3>Sofá 2 lugares</h3>
+          <div class="muted">Estofado com espuma D33</div>
+          <div style="display:flex;justify-content:space-between;align-items:end;margin-top:10px">
+            <div>
+              <div class="price">R$ 1.099,00</div>
+              <div class="muted">Retirada ou entrega</div>
+            </div>
+            <div class="buy"><button class="btn btn-wpp" onclick="openWhatsProduct('Sofá%202%20lugares','R$%201.099,00')">Comprar</button></div>
+          </div>
+        </article>
+
+        <!-- Produto 3 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=1200&q=60&auto=format&fit=crop" alt="Cama" />
+          <h3>Cama Queen</h3>
+          <div class="muted">Estrutura reforçada + cabeceira estofada</div>
+          <div style="display:flex;justify-content:space-between;align-items:end;margin-top:10px">
+            <div>
+              <div class="price">R$ 1.799,00</div>
+              <div class="muted">Parcele em até 12x</div>
+            </div>
+            <div class="buy"><button class="btn btn-wpp" onclick="openWhatsProduct('Cama%20Queen','R$%201.799,00')">Comprar</button></div>
+          </div>
+        </article>
+
+        <!-- Produto 4 (exemplo de produto em destaque) -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1616628188540-0b7f63c7ae90?w=1200&q=60&auto=format&fit=crop" alt="Estante" />
+          <h3>Estante modular</h3>
+          <div class="muted">Monte no seu estilo</div>
+          <div style="display:flex;justify-content:space-between;align-items:end;margin-top:10px">
+            <div>
+              <div class="price">R$ 599,00</div>
+              <div class="muted">Peça avulsa</div>
+            </div>
+            <div class="buy"><button class="btn btn-wpp" onclick="openWhatsProduct('Estante%20modular','R$%20599,00')">Comprar</button></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section style="margin-top:28px;display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+      <div style="flex:1;min-width:260px;background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)">
+        <h3>Por que comprar na MOVELAR?</h3>
+        <ul class="muted">
+          <li>Materiais certificados e assistência técnica</li>
+          <li>Transparência de preços e garantia</li>
+          <li>Atendimento direto no WhatsApp para tirar dúvidas e fechar pedido</li>
+        </ul>
+      </div>
+
+      <div style="width:320px;min-width:260px;background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)">
+        <h3>Contato rápido</h3>
+        <p class="muted">Telefone / WhatsApp:</p>
+        <p style="font-weight:800">+55 (00) 9 9999-9999</p>
+        <p class="muted">Endereço:</p>
+        <p>Rua Exemplo, 123 — Bairro — Cidade/UF</p>
+        <p class="muted">Funcionamento:</p>
+        <p>Segunda a Domingo — 09:00 às 20:00</p>
+        <div style="margin-top:8px"><button class="btn btn-wpp" onclick="openWhats('Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20produtos')">Abrir WhatsApp</button></div>
+      </div>
+    </section>
+
+    <footer id="contato">
+      <div>
+        <strong>MOVELAR</strong>
+        <div class="small">CNPJ: 00.000.000/0000-00</div>
+      </div>
+      <div class="small">© <span id="year"></span> MOVELAR — Todos os direitos reservados</div>
+    </footer>
+  </div>
+
+  <script>
+    // Substitua pelo seu telefone no formato internacional sem símbolos: 55XXXXXXXXXXX
+    const YOUR_PHONE = '5500000000000'; // EX: '5511999998888' (BR +55 + DDD + number)
+
+    // Insere ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openWhats(message){
+      const url = `https://wa.me/${YOUR_PHONE}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    }
+
+    function openWhatsProduct(productName,price){
+      const msg = `Olá!%20Tenho%20interesse%20no%20produto:%20${productName}%20(${price}).%20Quero%20finalizar%20a%20compra.`;
+      const url = `https://wa.me/${YOUR_PHONE}?text=${msg}`;
+      window.open(url,'_blank');
+    }
+
+    // Top CTA link binds
+    document.getElementById('whatsappTop').addEventListener('click',function(e){e.preventDefault(); openWhats('Olá%2C%20quero%20fazer%20um%20pedido%20pela%20MOVELAR')});
+    document.getElementById('heroWhats').addEventListener('click',function(){openWhats('Quero%20saber%20mais%20sobre%20os%20móveis%20da%20MOVELAR')});
+
+    // Nota: substitua YOUR_PHONE pela sua linha real para ativar o botão direto para WhatsApp.
+  </script>
+</body>
+</html>
